@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maryam | AI & Web Portfolio Card</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .profile-card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 18px;
+      max-width: 400px;
+      width: 100%;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 20px 35px rgba(0, 0, 0, 0.35);
+    }
+    .avatar {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      background: #38bdf8;
+      color: #0f172a;
+      font-size: 34px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 16px;
+    }
+    h1 {
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+    .tagline {
+      color: #94a3b8;
+      font-size: 14px;
+      margin-bottom: 18px;
+    }
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      background: #0f172a;
+      color: #38bdf8;
+      border: 1px solid #38bdf8;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .link-btn {
+      display: block;
+      text-decoration: none;
+      background: #2563eb;
+      color: #ffffff;
+      padding: 12px;
+      border-radius: 10px;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+    .link-btn:hover {
+      background: #1d4ed8;
+    }
+    .link-btn.secondary {
+      background: #334155;
+    }
+    .link-btn.secondary:hover {
+      background: #475569;
+    }
+  </style>
+</head>
+<body>
+  <div class="profile-card">
+    <div class="avatar">M</div>
+    <h1>Maryam</h1>
+    <p class="tagline">Applied AI Intern &amp; Python Developer</p>
+
+    <div class="skills">
+      <span class="badge">Python</span>
+      <span class="badge">FastAPI</span>
+      <span class="badge">SQL</span>
+      <span class="badge">HTML5</span>
+      <span class="badge">CSS3</span>
+    </div>
+
+    <div class="links">
+      <a class="link-btn" href="https://github.com" target="_blank">View GitHub Profile</a>
+      <a class="link-btn secondary" href="https://github.com" target="_blank">AI Resume Matcher Project</a>
+    </div>
+  </div>
+</body>
+</html>
